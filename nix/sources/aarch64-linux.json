@@ -1,7 +1,7 @@
 {
-  "file": "gcc-linux-arm64-native-4cb25d3a3d60.tar.zst",
-  "url": "https://github.com/Aliremu/gcc-nightly/releases/download/17.0.0-20261123-4cb25d3a3d60/gcc-linux-arm64-native-4cb25d3a3d60.tar.zst",
-  "sha256": "f983b71a4077d95b7065f66c35238ece8d7f23a1cbb2732a9de66d48c4e4501a",
+  "file": "gcc-linux-arm64-native-0beb11c5cd14.tar.zst",
+  "url": "https://github.com/Aliremu/gcc-nightly/releases/download/17.0.0-20261130-0beb11c5cd14/gcc-linux-arm64-native-0beb11c5cd14.tar.zst",
+  "sha256": "3f92c1de89ab19f38eb875d6348d363c2a71fa9f01afa8666d4ea8de02a3e414",
   "version": "17.0.0",
-  "commit": "4cb25d3a3d60"
+  "commit": "0beb11c5cd14"
 }
