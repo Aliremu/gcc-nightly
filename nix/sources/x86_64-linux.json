@@ -1,7 +1,7 @@
 {
-  "file": "gcc-linux-native-0beb11c5cd14.tar.zst",
-  "url": "https://github.com/Aliremu/gcc-nightly/releases/download/17.0.0-20261130-0beb11c5cd14/gcc-linux-native-0beb11c5cd14.tar.zst",
-  "sha256": "a30be469d03d8b090532e7d10b533322b837e3cbe41c8118b758dec0c24f04f5",
+  "file": "gcc-linux-native-61ab434655db.tar.zst",
+  "url": "https://github.com/Aliremu/gcc-nightly/releases/download/17.0.0-20261207-61ab434655db/gcc-linux-native-61ab434655db.tar.zst",
+  "sha256": "daedb5bdb7345115788eb071ad339287734428027f22e58b4586a65a78d5c33e",
   "version": "17.0.0",
-  "commit": "0beb11c5cd14"
+  "commit": "61ab434655db"
 }
